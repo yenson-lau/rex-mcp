@@ -210,3 +210,9 @@ uv run pytest -v
 uv run ruff check src tests
 REX_MCP_TRANSPORT=stdio uv run fastmcp inspect src/rex_mcp/server.py:mcp
 ```
+
+---
+
+## License
+
+[MIT](LICENSE)

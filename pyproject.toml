@@ -7,6 +7,8 @@ name = "rex-mcp"
 version = "0.1.0"
 description = "FastMCP server for Rex terminal multiplexer operations over Tailscale"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.11"
 dependencies = [
     "fastmcp>=2.12.0",
